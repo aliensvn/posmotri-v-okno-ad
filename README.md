@@ -52,3 +52,9 @@
 
 \- `fonts/` - шрифты
 
+
+
+
+
+Репозиторий проекта: https://github.com/aliensvn/posmotri-v-okno-ad
+
